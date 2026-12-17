@@ -10,10 +10,10 @@ Applied statistics and data analysis with a programming background. Turning raw 
 - **Focus:** Regression, Time Series, Categorical Data Analysis, Experimental Design (ANOVA)
 
 ### 📌 Selected Repositories
-- [Digital Loneliness Study](https://github.com/kkrc-b/dijital-yalnizlik-kategorik-analiz) — Survey ($n=385$), Correspondence Analysis & Log-Linear models (R, SPSS)
-- [ETS2 Time Series](https://github.com/kkrc-b/zaman-serisi-analizi) — SARIMA & Holt-Winters forecasting (R)
-- [Gaming Performance Regression](https://github.com/kkrc-b/oyun-performansi-regresyon-analizi) — Diagnostics, Stepwise AIC & Ridge (R)
-- [FPS Performance ANOVA](https://github.com/kkrc-b/fps-performance-anova) — Two-Way & Repeated Measures ANOVA, HC3 (SPSS)
+- [Digital Loneliness Study](https://github.com/mkaankrc/dijital-yalnizlik-kategorik-analiz) — Survey ($n=385$), Correspondence Analysis & Log-Linear models (R, SPSS)
+- [ETS2 Time Series](https://github.com/mkaankrc/zaman-serisi-analizi) — SARIMA & Holt-Winters forecasting (R)
+- [Gaming Performance Regression](https://github.com/mkaankrc/oyun-performansi-regresyon-analizi) — Diagnostics, Stepwise AIC & Ridge (R)
+- [FPS Performance ANOVA](https://github.com/mkaankrc/fps-performance-anova) — Two-Way & Repeated Measures ANOVA, HC3 (SPSS)
 
 ### 📫 Links
 - **LinkedIn:** [Kaan Karcı](https://www.linkedin.com/in/kaan-karc%C4%B1/)
