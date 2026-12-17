@@ -16,4 +16,4 @@ Applied statistics and data analysis with a programming background. Turning raw 
 - [FPS Performance ANOVA](https://github.com/kkrc-b/fps-performance-anova) — Two-Way & Repeated Measures ANOVA, HC3 (SPSS)
 
 ### 📫 Links
-- LinkedIn: `[https://linkedin.com/in/...](https://www.linkedin.com/in/kaan-karc%C4%B1/)`
+- **LinkedIn:** [Kaan Karcı](https://www.linkedin.com/in/kaan-karc%C4%B1/)
