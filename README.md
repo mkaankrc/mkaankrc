@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Muzaffer Kaan Karcı 👋
 
-<!--
-**kkrc-b/kkrc-b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 **Statistics Student at Hacettepe University** · **A.A. in Computer Programming (GPA 3.66)**
 
-Here are some ideas to get you started:
+Applied statistics and data analysis with a programming background. Turning raw data into models and reports in **R**, **Python**, **SQL**, and **IBM SPSS Statistics**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack
+- **Languages & DB:** R, Python (Pandas, NumPy, Matplotlib, Seaborn, scikit-learn), SQL (PostgreSQL)
+- **Statistics:** IBM SPSS Statistics
+- **Focus:** Regression, Time Series, Categorical Data Analysis, Experimental Design (ANOVA)
+
+### 📌 Selected Repositories
+- [Digital Loneliness Study](https://github.com/kkrc-b/dijital-yalnizlik-kategorik-analiz) — Survey ($n=385$), Correspondence Analysis & Log-Linear models (R, SPSS)
+- [ETS2 Time Series](https://github.com/kkrc-b/zaman-serisi-analizi) — SARIMA & Holt-Winters forecasting (R)
+- [Gaming Performance Regression](https://github.com/kkrc-b/oyun-performansi-regresyon-analizi) — Diagnostics, Stepwise AIC & Ridge (R)
+- [FPS Performance ANOVA](https://github.com/kkrc-b/fps-performance-anova) — Two-Way & Repeated Measures ANOVA, HC3 (SPSS)
+
+### 📫 Links
+- LinkedIn: `https://linkedin.com/in/...`
