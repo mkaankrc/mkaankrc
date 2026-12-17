@@ -1,6 +1,6 @@
 # Hi, I'm Muzaffer Kaan Karcı 👋
 
-📊 **Statistics Student at Hacettepe University** · **A.A. in Computer Programming (GPA 3.66)**
+📊 **Statistics Student at Hacettepe University** · **Associate Degree in Computer Programming (GPA 3.66)**
 
 Applied statistics and data analysis with a programming background. Turning raw data into models and reports in **R**, **Python**, **SQL**, and **IBM SPSS Statistics**.
 
